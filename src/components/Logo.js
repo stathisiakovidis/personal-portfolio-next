@@ -11,7 +11,7 @@ const Logo = () => {
     <div className="mt-2 flex flex-col items-center justify-center">
       <MotionLink
         href="/"
-        aria-label="Stathis Iakovidis – home"
+        aria-label="Stathis Iakovidis, home"
         className="flex h-16 w-16 items-center justify-center rounded-full bg-dark text-2xl font-bold text-white
           dark:border-2 dark:border-solid dark:border-light"
         whileHover={

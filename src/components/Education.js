@@ -25,9 +25,9 @@ const Details = ({ type, time, place, info, prefersReducedMotion }) => {
           {type}
         </h3>
         <span className="capitalize text-dark-muted font-medium dark:text-light-muted xs:text-sm">
-          {time} | {place}
+          {time ? `${time} | ${place}` : place}
         </span>
-        <p className="mt-2 font-medium leading-relaxed w-full md:text-sm">{info}</p>
+        {info && <p className="mt-2 font-medium leading-relaxed w-full md:text-sm">{info}</p>}
       </motion.div>
     </li>
   );
@@ -64,10 +64,18 @@ const Education = () => {
           />
 
           <Details
-            type={TEXTS.education.courses.title}
-            time={TEXTS.education.courses.time}
-            place={TEXTS.education.courses.place}
-            info={TEXTS.education.courses.description}
+            type={TEXTS.education.awsDeveloper.title}
+            time={TEXTS.education.awsDeveloper.time}
+            place={TEXTS.education.awsDeveloper.place}
+            info={TEXTS.education.awsDeveloper.field}
+            prefersReducedMotion={prefersReducedMotion}
+          />
+
+          <Details
+            type={TEXTS.education.awsSolutionsArchitect.title}
+            time={TEXTS.education.awsSolutionsArchitect.time}
+            place={TEXTS.education.awsSolutionsArchitect.place}
+            info={TEXTS.education.awsSolutionsArchitect.field}
             prefersReducedMotion={prefersReducedMotion}
           />
         </ul>

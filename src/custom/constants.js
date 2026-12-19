@@ -2,21 +2,21 @@ export const PROFESSIONAL_TITLE = "DevOps Engineer";
 export const PROFESSIONAL_TITLE_WITH_NAME = "Stathis Iakovidis - DevOps Engineer";
 
 export const PROFESSIONAL_DESCRIPTIONS = {
-  shortBio: "a DevOps Engineer with a passion for building robust, scalable infrastructure and automating deployment processes.",
+  shortBio: "a DevOps and platform engineer building the AWS CDK and GitHub Actions platform teams deploy through.",
   
-  homeScreenDescription: "As a skilled DevOps engineer, I am dedicated to designing and maintaining robust infrastructure, automating deployment pipelines, and optimizing cloud environments. Discover my portfolio for a complete overview of my skills, achievements, and professional journey.",
+  homeScreenDescription: "I'm a DevOps and platform engineer at Studyportals and an AWS Certified Developer - Associate. I build the AWS CDK and GitHub Actions platform our services deploy through, and the tooling behind our DORA delivery metrics: faster deployments, faster tests and safer infrastructure, by default.",
   
   aboutDescription: [
     "Hi, I'm Stathis Iakovidis, a DevOps and platform engineer on the Platform Operations team at Studyportals, an international study-choice platform used by millions of students.",
     "I work on the AWS CDK and GitHub Actions platform most of our services deploy through, and on the tooling behind our DORA delivery metrics. Recent results: about 40% faster deployments for a core service, a 9x faster test suite, and a read-only network map across 26+ AWS accounts.",
-    "I find the root cause before I fix anything, and I build tools that are safe by default. AWS Certified Developer – Associate, working towards Solutions Architect – Professional."
+    "I find the root cause before I fix anything, and I build tools that are safe by default. AWS Certified Developer - Associate, working towards Solutions Architect - Professional."
   ]
 };
 
 export const SEO_META = {
   homePage: {
     title: "Stathis Iakovidis | DevOps Engineer Portfolio",
-    description: "DevOps Engineer portfolio showcasing projects, skills, and experiences. Specializing in cloud infrastructure, CI/CD pipelines, and containerization.",
+    description: "Portfolio of Stathis Iakovidis, DevOps and platform engineer and AWS Certified Developer - Associate. AWS CDK, GitHub Actions, CI/CD and DORA metrics.",
     ogTitle: "Stathis Iakovidis | DevOps Engineer Portfolio",
     ogDescription: "DevOps Engineer portfolio showcasing projects, skills, and experiences.",
     twitterTitle: "Stathis Iakovidis | DevOps Engineer Portfolio",
@@ -24,11 +24,11 @@ export const SEO_META = {
   },
   aboutPage: {
     title: "About | Stathis Iakovidis - DevOps Engineer",
-    description: "Learn about Stathis Iakovidis, a DevOps Engineer with 3+ years of experience building scalable infrastructure, automating deployments, and optimizing cloud environments.",
+    description: "Learn about Stathis Iakovidis, a DevOps and platform engineer with 5+ years of experience, working on AWS CDK, GitHub Actions, CI/CD and DORA metrics.",
     ogTitle: "About | Stathis Iakovidis - DevOps Engineer",
-    ogDescription: "Learn about Stathis Iakovidis, a DevOps Engineer with 3+ years of experience.",
+    ogDescription: "Learn about Stathis Iakovidis, a DevOps and platform engineer with 5+ years of experience.",
     twitterTitle: "About | Stathis Iakovidis - DevOps Engineer",
-    twitterDescription: "Learn about Stathis Iakovidis, a DevOps Engineer with 3+ years of experience.",
+    twitterDescription: "Learn about Stathis Iakovidis, a DevOps and platform engineer with 5+ years of experience.",
   }
 };
 
@@ -62,7 +62,7 @@ export const TEXTS = {
         "Lead credential rotation across production systems with AWS Secrets Manager and SSM Parameter Store.",
       ],
       company: "Studyportals B.V.",
-      companyAddress: "Eindhoven Area, Netherlands · Hybrid",
+      companyAddress: "Eindhoven Area, Netherlands - Hybrid",
       companyLink: "https://studyportals.com/",
       time: "Oct 2024 - Present",
     },
@@ -76,11 +76,19 @@ export const TEXTS = {
       place: "University of Macedonia",
       time: "2016 - 2021"
     },
-    courses: {
-      title: "Online Coursework",
+    awsDeveloper: {
+      title: "AWS Certified Developer - Associate",
       description: "",
-      place: "Udemy and Coursera",
-      time: "2016 - Present"
+      place: "Amazon Web Services",
+      time: "Apr 2026",
+      field: ""
+    },
+    awsSolutionsArchitect: {
+      title: "AWS Certified Solutions Architect - Professional",
+      description: "",
+      place: "Amazon Web Services",
+      time: "In progress",
+      field: ""
     }
   },
 

@@ -38,9 +38,23 @@ const MobileSkill = ({ name, prefersReducedMotion }) => {
   );
 };
 
+// x / y are the bubble's offset from the centre of the orbit, in vw.
 const skills = [
-  "NextJS", "Node.js", "JavaScript", "ReactJS", "Kotlin",
-  "Typescript", "Git", "Java", "AWS", "AWS SDK", "Google Cloud"
+  { name: "AWS", x: "0vw", y: "-20vw" },
+  { name: "AWS CDK", x: "17vw", y: "12vw" },
+  { name: "GitHub Actions", x: "20vw", y: "-21vw" },
+  { name: "Docker", x: "16vw", y: "0vw" },
+  { name: "Python", x: "-15vw", y: "-4vw" },
+  { name: "Typescript", x: "15vw", y: "-12vw" },
+  { name: "Node.js", x: "-5vw", y: "-10vw" },
+  { name: "JavaScript", x: "20vw", y: "6vw" },
+  { name: "NextJS", x: "-20vw", y: "2vw" },
+  { name: "ReactJS", x: "0vw", y: "12vw" },
+  { name: "Kotlin", x: "-20vw", y: "-15vw" },
+  { name: "Java", x: "32vw", y: "-5vw" },
+  { name: "Git", x: "-35vw", y: "-5vw" },
+  { name: "AWS SDK", x: "28vw", y: "18vw" },
+  { name: "Google Cloud", x: "-25vw", y: "18vw" },
 ];
 
 const Skills = () => {
@@ -60,7 +74,7 @@ const Skills = () => {
         flex items-center justify-center mb-64 md:mb-32 rounded-full
         lg:bg-circularLightLg lg:dark:bg-circularDarkLg md:bg-circularLightMd md:dark:bg-circularDarkMd
         sm:bg-circularLightSm sm:dark:bg-circularDarkSm
-        lg:h-[80vh] sm:h-[60vh] xs:hidden"
+        lg:h-[80vh] sm:hidden"
       >
         <motion.div
           whileHover={prefersReducedMotion ? {} : { scale: 1.05 }}
@@ -71,21 +85,13 @@ const Skills = () => {
           DevOps
         </motion.div>
 
-        <Skill name="NextJS" x="-20vw" y="2vw" prefersReducedMotion={prefersReducedMotion} />
-        <Skill name="Node.js" x="-5vw" y="-10vw" prefersReducedMotion={prefersReducedMotion} />
-        <Skill name="JavaScript" x="20vw" y="6vw" prefersReducedMotion={prefersReducedMotion} />
-        <Skill name="ReactJS" x="0vw" y="12vw" prefersReducedMotion={prefersReducedMotion} />
-        <Skill name="Kotlin" x="-20vw" y="-15vw" prefersReducedMotion={prefersReducedMotion} />
-        <Skill name="Typescript" x="15vw" y="-12vw" prefersReducedMotion={prefersReducedMotion} />
-        <Skill name="Git" x="-35vw" y="-5vw" prefersReducedMotion={prefersReducedMotion} />
-        <Skill name="Java" x="32vw" y="-5vw" prefersReducedMotion={prefersReducedMotion} />
-        <Skill name="AWS" x="0vw" y="-20vw" prefersReducedMotion={prefersReducedMotion} />
-        <Skill name="AWS SDK" x="28vw" y="18vw" prefersReducedMotion={prefersReducedMotion} />
-        <Skill name="Google Cloud" x="-25vw" y="18vw" prefersReducedMotion={prefersReducedMotion} />
+        {skills.map(({ name, x, y }) => (
+          <Skill key={name} name={name} x={x} y={y} prefersReducedMotion={prefersReducedMotion} />
+        ))}
       </div>
 
       {/* Mobile grid layout */}
-      <div className="hidden xs:flex xs:flex-wrap xs:justify-center xs:gap-3 xs:py-8 xs:mb-16">
+      <div className="hidden sm:flex sm:flex-wrap sm:items-center sm:justify-center sm:gap-3 sm:py-8 sm:mb-16">
         <motion.div
           initial={prefersReducedMotion ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.8 }}
           whileInView={{ opacity: 1, scale: 1 }}
@@ -95,8 +101,8 @@ const Skills = () => {
         >
           DevOps
         </motion.div>
-        {skills.map((skill) => (
-          <MobileSkill key={skill} name={skill} prefersReducedMotion={prefersReducedMotion} />
+        {skills.map(({ name }) => (
+          <MobileSkill key={name} name={name} prefersReducedMotion={prefersReducedMotion} />
         ))}
       </div>
     </>
