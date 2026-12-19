@@ -70,11 +70,11 @@ export const TEXTS = {
 
   education: {
     bachelors: {
-      title: "Bachelor's degree, Computer Science and Economics",
+      title: "Bachelor of Science in Applied Informatics - Computer Science",
       description: "",
-      field: "Applied Informatics",
-      place: "University of Macedonia",
-      time: "2016 - 2021"
+      field: "",
+      place: "University of Macedonia, Thessaloniki",
+      time: "Sep 2016 - Jan 2022"
     },
     awsDeveloper: {
       title: "AWS Certified Developer - Associate",
