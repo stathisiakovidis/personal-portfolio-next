@@ -10,6 +10,7 @@ const Details = ({
   time,
   address,
   work,
+  highlights = [],
   prefersReducedMotion,
 }) => {
   const ref = useRef(null);
@@ -32,7 +33,8 @@ const Details = ({
         <h3 className="capitalize font-bold text-2xl sm:text-xl xs:text-lg">
           {position}{" "}
           <a
-            className="capitalize text-primary dark:text-primaryDark"
+            className="capitalize text-primary dark:text-primaryDark underline-offset-4
+              decoration-2 hover:underline"
             href={companyLink}
             target="_blank"
             rel="noopener noreferrer"
@@ -43,9 +45,19 @@ const Details = ({
         <span className="capitalize text-dark-muted font-medium dark:text-light-muted xs:text-sm">
           {time} | {address}
         </span>
-        <p className="whitespace-pre-line font-medium w-full md:text-sm">
-          {work}
-        </p>
+        {work && (
+          <p className="mt-2 whitespace-pre-line font-medium leading-relaxed w-full md:text-sm">
+            {work}
+          </p>
+        )}
+        {highlights.length > 0 && (
+          <ul className="mt-3 w-full list-disc space-y-2 pl-5 font-medium leading-relaxed
+            marker:text-primary dark:marker:text-primaryDark md:text-sm">
+            {highlights.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+        )}
       </motion.div>
     </li>
   );
@@ -80,6 +92,7 @@ const Experience = () => {
             time={TEXTS.experience.exp2.time}
             address={TEXTS.experience.exp2.companyAddress}
             work={TEXTS.experience.exp2.description}
+            highlights={TEXTS.experience.exp2.highlights}
             prefersReducedMotion={prefersReducedMotion}
           />
 

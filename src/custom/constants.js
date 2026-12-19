@@ -7,9 +7,9 @@ export const PROFESSIONAL_DESCRIPTIONS = {
   homeScreenDescription: "As a skilled DevOps engineer, I am dedicated to designing and maintaining robust infrastructure, automating deployment pipelines, and optimizing cloud environments. Discover my portfolio for a complete overview of my skills, achievements, and professional journey.",
   
   aboutDescription: [
-    "Hi, I'm <strong>Stathis Iakovidis</strong>, a DevOps Engineer with a passion for building robust, scalable infrastructure and automating deployment processes. With 3 years of experience in the field.",
-    "I believe that DevOps is about more than just infrastructure – it's about bridging the gap between development and operations, creating seamless pipelines, and enabling teams to deliver value faster.",
-    "Whether I'm designing cloud architectures, implementing CI/CD pipelines, managing containerized applications, or optimizing system performance, I bring my commitment to reliability, security, and continuous improvement to every project I work on. I look forward to the opportunity to bring my skills and passion to your next project."
+    "Hi, I'm Stathis Iakovidis, a DevOps and platform engineer on the Platform Operations team at Studyportals, an international study-choice platform used by millions of students.",
+    "I work on the AWS CDK and GitHub Actions platform most of our services deploy through, and on the tooling behind our DORA delivery metrics. Recent results: about 40% faster deployments for a core service, a 9x faster test suite, and a read-only network map across 26+ AWS accounts.",
+    "I find the root cause before I fix anything, and I build tools that are safe by default. AWS Certified Developer – Associate, working towards Solutions Architect – Professional."
   ]
 };
 
@@ -52,9 +52,17 @@ export const TEXTS = {
     },
     exp2: {
       title: "Medior DevOps Engineer",
-      description: "",
+      description: "Platform Operations team at Studyportals, an international study-choice platform used by millions of students.",
+      highlights: [
+        "Own and extend an internal AWS CDK-based platform for pipeline orchestration and stack management (GitHub Actions, Docker), the shared deployment pipeline most company services use.",
+        "Cut a core service's deployment time from about 14.2 to 8.7 minutes (about 40% faster) through controlled experiments on production-like copies, keeping every production health check.",
+        "Own the tooling behind the company's DORA metrics dashboards. Consolidated scattered scripts into one tested tool and fixed batch-release misreporting (88 reported gaps reduced to 7 real ones).",
+        "Led a build-versus-buy decision and designed an automated, read-only network map across 26+ AWS accounts and 6 regions (Organizations, StackSets).",
+        "Made the team's test suite 9x faster (12.6 s to 1.4 s) with 90% less memory.",
+        "Lead credential rotation across production systems with AWS Secrets Manager and SSM Parameter Store.",
+      ],
       company: "Studyportals B.V.",
-      companyAddress: "Eindhoven, Netherlands",
+      companyAddress: "Eindhoven Area, Netherlands · Hybrid",
       companyLink: "https://studyportals.com/",
       time: "Oct 2024 - Present",
     },
