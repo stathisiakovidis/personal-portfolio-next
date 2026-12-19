@@ -41,20 +41,20 @@ const MobileSkill = ({ name, prefersReducedMotion }) => {
 // x / y are the bubble's offset from the centre of the orbit, in vw.
 const skills = [
   { name: "AWS", x: "0vw", y: "-20vw" },
-  { name: "AWS CDK", x: "17vw", y: "12vw" },
-  { name: "GitHub Actions", x: "20vw", y: "-21vw" },
+  { name: "AWS CDK", x: "-14vw", y: "-21vw" },
+  { name: "GitHub Actions", x: "20vw", y: "-19vw" },
   { name: "Docker", x: "16vw", y: "0vw" },
   { name: "Python", x: "-15vw", y: "-4vw" },
-  { name: "Typescript", x: "15vw", y: "-12vw" },
+  { name: "TypeScript", x: "15vw", y: "-12vw" },
   { name: "Node.js", x: "-5vw", y: "-10vw" },
   { name: "JavaScript", x: "20vw", y: "6vw" },
-  { name: "NextJS", x: "-20vw", y: "2vw" },
-  { name: "ReactJS", x: "0vw", y: "12vw" },
+  { name: "Bash", x: "-20vw", y: "2vw" },
+  { name: "Grafana", x: "0vw", y: "12vw" },
   { name: "Kotlin", x: "-20vw", y: "-15vw" },
   { name: "Java", x: "32vw", y: "-5vw" },
   { name: "Git", x: "-35vw", y: "-5vw" },
-  { name: "AWS SDK", x: "28vw", y: "18vw" },
-  { name: "Google Cloud", x: "-25vw", y: "18vw" },
+  { name: "DynamoDB", x: "25vw", y: "15vw" },
+  { name: "CloudFormation", x: "-23vw", y: "16vw" },
 ];
 
 const Skills = () => {
@@ -63,18 +63,19 @@ const Skills = () => {
 
   return (
     <>
-      <h2 className="font-bold text-8xl mt-64 w-full text-center md:text-6xl xs:text-4xl md:mt-32 xs:mt-16">
+      <h2 className="font-bold text-8xl mt-64 w-full text-center lg:mt-48 md:text-6xl md:mt-32 sm:mt-24 xs:text-4xl">
         Skills
       </h2>
 
-      {/* Desktop/Tablet circular layout */}
+      {/* Desktop/Tablet circular layout. Height is in vw like the bubble
+          offsets, and the clip is a true ellipse, so rings and bubbles stay
+          inside the orbit on any window shape. */}
       <div
         ref={ref}
-        className="w-full h-screen relative bg-circularLight dark:bg-circularDark
-        flex items-center justify-center mb-64 md:mb-32 rounded-full
+        className="w-full h-[58vw] xl:h-[64vw] lg:h-[66vw] md:h-[74vw] relative bg-circularLight dark:bg-circularDark
+        flex items-center justify-center mb-64 md:mb-32 rounded-[50%]
         lg:bg-circularLightLg lg:dark:bg-circularDarkLg md:bg-circularLightMd md:dark:bg-circularDarkMd
-        sm:bg-circularLightSm sm:dark:bg-circularDarkSm
-        lg:h-[80vh] sm:hidden"
+        sm:hidden"
       >
         <motion.div
           whileHover={prefersReducedMotion ? {} : { scale: 1.05 }}

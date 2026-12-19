@@ -2,6 +2,7 @@ import React, { useRef } from "react";
 import { motion, useScroll, useReducedMotion } from "framer-motion";
 import LiIcon from "./LiIcon";
 import { TEXTS } from "@/custom/constants";
+import { useTimelineHeight } from "./Hooks/useTimelineHeight";
 
 const Details = ({
   position,
@@ -66,23 +67,31 @@ const Details = ({
 const Experience = () => {
   const ref = useRef(null);
   const prefersReducedMotion = useReducedMotion();
+  const lineRef = useRef(null);
+  const lineHeight = useTimelineHeight(ref);
 
+  // Fill the line as it scrolls into view; complete once its end (the last
+  // dot) reaches the bottom of the viewport, so it always finishes.
   const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start end", "end center"],
+    target: lineRef,
+    offset: ["start end", "end end"],
   });
 
   return (
-    <div className="my-64">
+    <div className="my-64 lg:my-48 md:my-32 sm:my-24">
       <h2 className="font-bold text-8xl mb-32 w-full text-center md:text-6xl xs:text-4xl md:mb-16">
         Experience
       </h2>
 
       <div ref={ref} className="relative w-[75%] mx-auto lg:w-[90%] md:w-full">
         <motion.div
-          className="absolute left-9 top-0 w-[4px] md:w-[2px] md:left-[30px] xs:left-[20px] h-full bg-dark
+          ref={lineRef}
+          className="absolute left-9 top-0 w-[4px] md:w-[2px] md:left-[30px] xs:left-[20px] bg-dark
             origin-top rounded-full dark:bg-primaryDark dark:shadow-3xl"
-          style={prefersReducedMotion ? { scaleY: 1 } : { scaleY: scrollYProgress }}
+          style={{
+            height: lineHeight ?? "100%",
+            scaleY: prefersReducedMotion ? 1 : scrollYProgress,
+          }}
         />
         <ul className="w-full flex flex-col items-start justify-between ml-4 xs:ml-2">
           <Details

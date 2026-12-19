@@ -1,7 +1,7 @@
 import Layout from "@/components/Layout";
 import Head from "next/head";
 import Image from "next/image";
-import profile from "../../public/images/profile/developer-pic.png";
+import profile from "../../public/images/profile/developer-pic.webp";
 import { useInView, useMotionValue, useSpring, useReducedMotion } from "framer-motion";
 import { useEffect, useRef } from "react";
 import Skills from "@/components/Skills";
@@ -9,6 +9,7 @@ import Experience from "@/components/Experience";
 import Education from "@/components/Education";
 import AnimatedText from "@/components/AnimatedText";
 import TransitionEffect from "@/components/TransitionEffect";
+import KeepTogether from "@/components/KeepTogether";
 import { SEO_META, PROFESSIONAL_DESCRIPTIONS } from "@/custom/constants";
 
 function AnimatedNumberFramerMotion({ value }) {
@@ -80,7 +81,7 @@ export default function About() {
                 {PROFESSIONAL_DESCRIPTIONS.aboutDescription[1]}
               </p>
               <p className="font-medium leading-relaxed">
-                {PROFESSIONAL_DESCRIPTIONS.aboutDescription[2]}
+                <KeepTogether text={PROFESSIONAL_DESCRIPTIONS.aboutDescription[2]} />
               </p>
             </div>
             <div className="relative col-span-3 h-max rounded-2xl border-2 border-solid border-dark 

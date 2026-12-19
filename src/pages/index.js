@@ -5,10 +5,11 @@ import Head from "next/head";
 import Image from "next/image";
 import Link from "next/link";
 import lightBulb from "../../public/images/svgs/miscellaneous_icons_1.svg";
-import homeGif from "../../public/images/profile/developer-gif.gif";
 import TransitionEffect from "@/components/TransitionEffect";
 import urls from "../custom/urls";
 import { SEO_META, TEXTS } from "../custom/constants";
+import HeroAnimation from "@/components/HeroAnimation";
+import KeepTogether from "@/components/KeepTogether";
 
 
 export default function Home() {
@@ -33,22 +34,16 @@ export default function Home() {
         className={`flex min-h-screen items-center text-dark dark:text-light sm:items-start`}
       >
         <Layout className="pt-0! md:pt-16! sm:pt-16!">
-          <div className="flex w-full items-start justify-around gap-12 md:flex-col md:gap-0">
-            <div className="w-1/2 lg:hidden md:inline-block md:w-full">
-              <Image
-                src={homeGif}
-                alt="Animated illustration of a developer working at a laptop"
-                className="h-auto w-auto rounded-3xl dark:ring-1 dark:ring-light/10"
-                sizes="100vw"
-                priority
-              />
+          <div className="flex w-full items-start justify-around gap-12 lg:flex-col lg:items-center lg:gap-10">
+            <div className="w-1/2 lg:w-2/3 md:w-full">
+              <HeroAnimation />
             </div>
-            <div className="flex w-1/2 flex-col items-center self-center lg:w-full lg:text-center md:pt-16!">
+            <div className="flex w-1/2 flex-col items-center self-center lg:w-full lg:text-center">
               <AnimatedText
                 text={TEXTS.homeScreen.title}
                 className="text-left! text-6xl! xl:text-5xl! lg:text-center! lg:text-6xl! md:text-5xl! sm:text-3xl!"
               />
-              <p className="my-4 max-w-prose text-base leading-relaxed font-medium md:text-sm">{TEXTS.homeScreen.description}</p>
+              <p className="my-4 max-w-prose self-start text-base leading-relaxed font-medium lg:self-center md:text-sm"><KeepTogether text={TEXTS.homeScreen.description} /></p>
               <div className="mt-2 flex items-center self-start lg:self-center sm:flex-col sm:w-full sm:gap-3">
                 <Link
                   href="/Efstathios_Iakovidis_Resume.pdf"
@@ -82,7 +77,7 @@ export default function Home() {
           </div>
         </Layout>
 
-        <div className="absolute right-8 bottom-8 inline-block w-24 md:hidden">
+        <div className="absolute right-8 bottom-8 inline-block w-24 lg:hidden">
           <Image
             className="relative h-auto w-full motion-safe:animate-[float_6s_ease-in-out_infinite]"
             src={lightBulb}

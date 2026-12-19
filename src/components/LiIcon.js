@@ -3,7 +3,9 @@ import { motion, useScroll } from "framer-motion";
 const LiIcon = ({ reference, prefersReducedMotion }) => {
   const { scrollYProgress } = useScroll({
     target: reference,
-    offset: ["center end", "center center"],
+    // Fill as the item scrolls in; complete once it is fully on screen, which
+    // the last item can always reach (the footer sits below it).
+    offset: ["start end", "end end"],
     layoutEffect: false,
   });
 
