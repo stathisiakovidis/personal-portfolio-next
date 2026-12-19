@@ -5,8 +5,17 @@ const nextConfig = {
   output: "export",
   distDir: "dist",
   images: {
-    unoptimized: true
-  }
-}
+    unoptimized: true,
+  },
+  compiler: {
+    removeConsole: process.env.NODE_ENV === "production",
+  },
+  experimental: {
+    optimizeCss: true,
+  },
+  poweredByHeader: false,
+  // Hide the Next.js dev tools "N" button shown during `npm run dev`
+  devIndicators: false,
+};
 
-module.exports = nextConfig
+module.exports = nextConfig;
