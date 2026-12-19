@@ -56,7 +56,7 @@ const Skills = () => {
       {/* Desktop/Tablet circular layout */}
       <div
         ref={ref}
-        className="w-full h-[100vh] relative bg-circularLight dark:bg-circularDark
+        className="w-full h-screen relative bg-circularLight dark:bg-circularDark
         flex items-center justify-center mb-64 md:mb-32 rounded-full
         lg:bg-circularLightLg lg:dark:bg-circularDarkLg md:bg-circularLightMd md:dark:bg-circularDarkMd
         sm:bg-circularLightSm sm:dark:bg-circularDarkSm

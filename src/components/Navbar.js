@@ -18,11 +18,11 @@ const CustomLink = ({ href, title, className = "" }) => {
   const router = useRouter();
 
   return (
-    <Link href={href} className={`${className}  rounded relative group lg:text-light lg:dark:text-dark`}>
+    <Link href={href} className={`${className}  rounded-sm relative group lg:text-light lg:dark:text-dark`}>
       {title}
       <span
         className={`
-              inline-block h-[1px]  bg-dark absolute left-0 -bottom-0.5 
+              inline-block h-px  bg-dark absolute left-0 -bottom-0.5 
               group-hover:w-full transition-[width] ease duration-300 dark:bg-light
               ${router.asPath === href ? "w-full" : " w-0"} lg:bg-light lg:dark:bg-dark
               `}
@@ -50,7 +50,7 @@ const CustomMobileLink = ({ href, title, className = "", toggle }) => {
       {title}
       <span
         className={`
-          inline-block h-[1px] bg-dark absolute left-0 -bottom-0.5
+          inline-block h-px bg-dark absolute left-0 -bottom-0.5
           group-hover:w-full transition-[width] ease duration-300 dark:bg-light
           ${router.asPath === href ? "w-full" : "w-0"} lg:bg-light lg:dark:bg-dark
         `}
@@ -88,9 +88,9 @@ const Navbar = () => {
         onClick={handleClick}
       >
         <span className="sr-only">Open main menu</span>
-        <span className={`bg-dark dark:bg-light block h-0.5 w-6 rounded-sm transition-all duration-300 ease-out ${isOpen ? 'rotate-45 translate-y-1' : '-translate-y-0.5'}`}></span>
-        <span className={`bg-dark dark:bg-light block h-0.5 w-6 rounded-sm transition-all duration-300 ease-out ${isOpen ? 'opacity-0' : 'opacity-100'} my-0.5`}></span>
-        <span className={`bg-dark dark:bg-light block h-0.5 w-6 rounded-sm transition-all duration-300 ease-out ${isOpen ? '-rotate-45 -translate-y-1' : 'translate-y-0.5'}`}></span>
+        <span className={`bg-dark dark:bg-light block h-0.5 w-6 rounded-xs transition-all duration-300 ease-out ${isOpen ? 'rotate-45 translate-y-1' : '-translate-y-0.5'}`}></span>
+        <span className={`bg-dark dark:bg-light block h-0.5 w-6 rounded-xs transition-all duration-300 ease-out ${isOpen ? 'opacity-0' : 'opacity-100'} my-0.5`}></span>
+        <span className={`bg-dark dark:bg-light block h-0.5 w-6 rounded-xs transition-all duration-300 ease-out ${isOpen ? '-rotate-45 -translate-y-1' : 'translate-y-0.5'}`}></span>
       </button>
 
       <div className="w-full flex justify-between items-center lg:hidden"

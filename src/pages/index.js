@@ -32,7 +32,7 @@ export default function Home() {
       <article
         className={`flex min-h-screen items-center text-dark dark:text-light sm:items-start`}
       >
-        <Layout className="!pt-0 md:!pt-16 sm:!pt-16">
+        <Layout className="pt-0! md:pt-16! sm:pt-16!">
           <div className="flex w-full items-start justify-around md:flex-col">
             <div className="w-1/2 lg:hidden md:inline-block md:w-full">
               <Image
@@ -43,12 +43,12 @@ export default function Home() {
                 priority
               />
             </div>
-            <div className="flex w-1/2 flex-col items-center self-center lg:w-full lg:text-center md:!pt-16">
+            <div className="flex w-1/2 flex-col items-center self-center lg:w-full lg:text-center md:pt-16!">
               <AnimatedText
                 text={TEXTS.homeScreen.title}
-                className="!text-left !text-6xl xl:!text-5xl lg:!text-center lg:!text-6xl md:!text-5xl sm:!text-3xl"
+                className="text-left! text-6xl! xl:text-5xl! lg:text-center! lg:text-6xl! md:text-5xl! sm:text-3xl!"
               />
-              <p className="my-4 text-base font-medium md:text-sm sm:!text-xs">{TEXTS.homeScreen.description}</p>
+              <p className="my-4 text-base font-medium md:text-sm sm:text-xs!">{TEXTS.homeScreen.description}</p>
               <div className="mt-2 flex items-center self-start lg:self-center sm:flex-col sm:w-full sm:gap-3">
                 <Link
                   href="/Efstathios_Iakovidis_Resume.pdf"
@@ -62,7 +62,7 @@ export default function Home() {
                     min-h-[44px] transition-colors"
                   download
                 >
-                  Resume <DownloadIcon className="ml-1 !w-6 md:!w-4" />
+                  Resume <DownloadIcon className="ml-1 w-6! md:w-4!" />
                 </Link>
 
                 <Link
@@ -74,7 +74,7 @@ export default function Home() {
                     sm:ml-0 sm:w-full sm:py-3 sm:border-2 sm:border-dark sm:dark:border-light sm:rounded-lg
                     min-h-[44px] transition-colors hover:bg-dark/10 dark:hover:bg-light/10"
                 >
-                  Contact <EmailIcon className="ml-1 !w-7 md:!w-4" />
+                  Contact <EmailIcon className="ml-1 w-7! md:w-4!" />
                 </Link>
               </div>
             </div>

@@ -64,7 +64,7 @@ export default function About() {
         <Layout className="pt-16">
           <AnimatedText
             text="Passion Fuels Purpose!"
-            className="mb-16 !text-8xl !leading-tight lg:!text-7xl sm:!text-6xl xs:!text-4xl sm:mb-8"
+            className="mb-16 text-8xl! leading-tight! lg:text-7xl! sm:text-6xl! xs:text-4xl! sm:mb-8"
           />
 
           <div className="grid w-full grid-cols-8 gap-16 sm:gap-8">
@@ -88,7 +88,7 @@ export default function About() {
             xl:col-span-4 md:col-span-8 md:order-1
             ">
               <div
-                className="absolute  top-0 -right-3 -z-10 h-[103%] w-[102%]  rounded-[2rem] rounded-br-3xl 
+                className="absolute  top-0 -right-3 -z-10 h-[103%] w-[102%]  rounded-4xl rounded-br-3xl 
                 bg-dark
         dark:bg-light  "
               />

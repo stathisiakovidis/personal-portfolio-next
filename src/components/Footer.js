@@ -9,7 +9,7 @@ const Footer = () => {
       className="w-full border-t-2 border-solid border-dark
       font-medium text-lg dark:text-light dark:border-light sm:text-base xs:text-sm"
     >
-      <Layout className="!py-8 flex items-center justify-between lg:flex-col lg:!py-6 sm:!py-4">
+      <Layout className="py-8! flex items-center justify-between lg:flex-col lg:py-6! sm:py-4!">
         <span className="lg:text-center">{new Date().getFullYear()} &copy; All Rights Reserved.</span>
 
         <div className="flex items-center lg:py-2 sm:py-1 sm:flex-col">
