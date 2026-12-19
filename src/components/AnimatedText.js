@@ -1,7 +1,8 @@
 import { motion, useReducedMotion } from "framer-motion";
 import React from "react";
 
-const AnimatedText = ({ text, className = "" }) => {
+const AnimatedText = ({ text, className = "", as = "h1" }) => {
+  const Heading = motion[as];
   const prefersReducedMotion = useReducedMotion();
 
   const quote = {
@@ -36,7 +37,7 @@ const AnimatedText = ({ text, className = "" }) => {
       className="py-2 w-full mx-auto flex flex-col items-center justify-center text-center
     overflow-hidden sm:py-0"
     >
-      <motion.h1
+      <Heading
         className={`inline-block text-dark dark:text-light
       text-8xl font-bold w-full capitalize ${className} xl:text-6xl`}
         variants={quote}
@@ -54,7 +55,7 @@ const AnimatedText = ({ text, className = "" }) => {
             </motion.span>
           );
         })}
-      </motion.h1>
+      </Heading>
     </div>
   );
 };

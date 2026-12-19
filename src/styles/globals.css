@@ -8,6 +8,10 @@
 */
 @theme {
   --breakpoint-*: initial;
+
+  /* Brand colours as CSS variables (also used by focus and selection styles) */
+  --color-primary: #a020f0;
+  --color-primaryDark: #58e6d9;
 }
 @custom-variant 2xl (@media (max-width: 1535px));
 @custom-variant xl (@media (max-width: 1279px));
@@ -31,6 +35,17 @@
   ::backdrop,
   ::file-selector-button {
     border-color: var(--color-gray-200, currentcolor);
+  }
+}
+
+/* Gentle idle float for decorative illustrations */
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
   }
 }
 
@@ -70,6 +85,40 @@
   a,
   button {
     @apply touch-manipulation;
+  }
+
+  /* Restore the pointer on buttons (Tailwind v4 defaults to the arrow) */
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  /* Visible keyboard focus for every interactive element */
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  .dark :focus-visible {
+    outline-color: var(--color-primaryDark);
+  }
+
+  /* Brand-coloured text selection */
+  ::selection {
+    background-color: color-mix(in srgb, var(--color-primary) 25%, transparent);
+  }
+  .dark ::selection {
+    background-color: color-mix(in srgb, var(--color-primaryDark) 30%, transparent);
+  }
+
+  /* Avoid single orphaned words in headings, nicer paragraph wrapping */
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
   }
 
   /* Smooth scrolling for anchor links */

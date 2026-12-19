@@ -9,10 +9,10 @@ const NotFound = () => {
   return (
     <>
       <Head>
-        <title>404 Page </title>
+        <title>404 – Page Not Found</title>
         <meta
           name="description"
-          content="404 Page"
+          content="The page you are looking for does not exist."
         />
       </Head>
       <TransitionEffect />
@@ -20,14 +20,16 @@ const NotFound = () => {
         <Layout className="relative bg-transparent! pt-16! flex flex-col items-center justify-center">
           <AnimatedText text="404" className=" " />
           <AnimatedText
+            as="h2"
             text="Page Not Found."
-            className=" text-7xl! "
+            className="text-7xl! md:text-5xl! sm:text-4xl!"
           />
           <Link
             href="/"
             className="self-center mt-4! inline-block rounded-lg border-2 border-solid bg-dark px-4 py-2
-        font-semibold text-light hover:border-dark hover:bg-light hover:text-dark 
-        dark:bg-light dark:text-dark dark:hover:bg-dark dark:hover:text-light dark:hover:border-light
+        font-semibold text-light min-h-[44px] transition-colors duration-200
+        border-dark hover:bg-light hover:text-dark 
+        dark:border-light dark:bg-light dark:text-dark dark:hover:bg-dark dark:hover:text-light dark:hover:border-light
         "
           >
             Go To Home

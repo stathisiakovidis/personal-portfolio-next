@@ -73,13 +73,13 @@ export default function About() {
               <h2 className="mb-4 text-lg font-bold uppercase text-dark-muted dark:text-light-muted">
                 BIOGRAPHY
               </h2>
-              <p className="font-medium ">
+              <p className="font-medium leading-relaxed">
                 {PROFESSIONAL_DESCRIPTIONS.aboutDescription[0]}
               </p>
-              <p className="my-4 font-medium">
+              <p className="my-4 font-medium leading-relaxed">
                 {PROFESSIONAL_DESCRIPTIONS.aboutDescription[1]}
               </p>
-              <p className="font-medium">
+              <p className="font-medium leading-relaxed">
                 {PROFESSIONAL_DESCRIPTIONS.aboutDescription[2]}
               </p>
             </div>
@@ -112,10 +112,10 @@ export default function About() {
                 <span className="inline-block text-7xl font-bold md:text-6xl sm:text-5xl xs:text-4xl" aria-hidden="true">
                   <AnimatedNumberFramerMotion value={15} />+
                 </span>
-                <h2 className="mb-4 text-xl font-medium capitalize text-dark-muted dark:text-light-muted
+                <p className="mb-4 text-xl font-medium capitalize text-dark-muted dark:text-light-muted
                 xl:text-center md:text-lg sm:text-base xs:text-sm" aria-hidden="true">
                   projects completed
-                </h2>
+                </p>
               </div>
 
               <div
@@ -126,10 +126,10 @@ export default function About() {
                 <span className="inline-block text-7xl font-bold md:text-6xl sm:text-5xl xs:text-4xl" aria-hidden="true">
                   <AnimatedNumberFramerMotion value={3} />+
                 </span>
-                <h2 className="mb-4 text-xl font-medium capitalize text-dark-muted dark:text-light-muted
+                <p className="mb-4 text-xl font-medium capitalize text-dark-muted dark:text-light-muted
                 xl:text-center md:text-lg sm:text-base xs:text-sm" aria-hidden="true">
                   Years of experience
-                </h2>
+                </p>
               </div>
             </div>
           </div>

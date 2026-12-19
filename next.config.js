@@ -14,6 +14,8 @@ const nextConfig = {
     optimizeCss: true,
   },
   poweredByHeader: false,
+  // Hide the Next.js dev tools "N" button shown during `npm run dev`
+  devIndicators: false,
 };
 
 module.exports = nextConfig;

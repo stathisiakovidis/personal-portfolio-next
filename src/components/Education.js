@@ -27,7 +27,7 @@ const Details = ({ type, time, place, info, prefersReducedMotion }) => {
         <span className="capitalize text-dark-muted font-medium dark:text-light-muted xs:text-sm">
           {time} | {place}
         </span>
-        <p className="font-medium w-full md:text-sm">{info}</p>
+        <p className="mt-2 font-medium leading-relaxed w-full md:text-sm">{info}</p>
       </motion.div>
     </li>
   );

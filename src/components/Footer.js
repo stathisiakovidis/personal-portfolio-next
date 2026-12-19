@@ -14,7 +14,7 @@ const Footer = () => {
 
         <div className="flex items-center lg:py-2 sm:py-1 sm:flex-col">
           <span>Built by</span>
-          <span className="text-primary text-2xl px-1 dark:text-primaryDark sm:text-xl">
+          <span className="text-primary text-2xl font-semibold px-1 dark:text-primaryDark sm:text-xl">
             Stathis Iakovidis
           </span>
         </div>
@@ -22,8 +22,9 @@ const Footer = () => {
         <Link
           href={urls.linkedin}
           target="_blank"
-          className="underline underline-offset-2 py-2 px-4 rounded-lg
-          hover:bg-dark/10 dark:hover:bg-light/10 transition-colors
+          rel="noopener noreferrer"
+          className="underline underline-offset-4 decoration-2 decoration-primary dark:decoration-primaryDark
+          py-2 px-4 rounded-lg hover:bg-dark/10 dark:hover:bg-light/10 transition-colors duration-200
           min-h-[44px] flex items-center justify-center"
         >
           Direct Message

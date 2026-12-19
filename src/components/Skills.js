@@ -14,7 +14,7 @@ const Skill = ({ name, x, y, prefersReducedMotion }) => {
           : { x: x, y: y, transition: { duration: 1.5 } }
       }
       viewport={{ once: true }}
-      className="cursor-pointer w-max origin-center absolute
+      className="w-max origin-center absolute shadow-md
        font-semibold bg-dark text-light py-3 px-6 rounded-full dark:bg-light dark:text-dark
        lg:py-2 lg:px-4 md:text-sm md:py-1.5 md:px-3"
     >
@@ -64,7 +64,8 @@ const Skills = () => {
       >
         <motion.div
           whileHover={prefersReducedMotion ? {} : { scale: 1.05 }}
-          className="cursor-pointer flex rounded-full font-semibold bg-dark text-light p-8 shadow-dark
+          className="flex rounded-full font-semibold bg-dark text-light p-8 shadow-xl shadow-primary/30
+          dark:shadow-primaryDark/30
           dark:bg-light dark:text-dark lg:p-6 md:p-4"
         >
           DevOps
@@ -94,8 +95,8 @@ const Skills = () => {
         >
           DevOps
         </motion.div>
-        {skills.map((skill, index) => (
-          <MobileSkill key={index} name={skill} prefersReducedMotion={prefersReducedMotion} />
+        {skills.map((skill) => (
+          <MobileSkill key={skill} name={skill} prefersReducedMotion={prefersReducedMotion} />
         ))}
       </div>
     </>
